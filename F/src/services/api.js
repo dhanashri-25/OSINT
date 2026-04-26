@@ -1,0 +1,7 @@
+import axios from "axios";
+
+const API_URL = "http://localhost:5000/api/recon";
+
+export const runRecon = async (q, typ) => {
+  return await axios.post(API_URL, { q, type: typ });
+};
